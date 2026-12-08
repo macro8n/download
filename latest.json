@@ -1,6 +1,26 @@
 {
-  "version": "0.1.15",
-  "file": "macro8n-latest.msi",
-  "sha256": "3d2c7490c84e142b9c67e1dcd0977bb9763a00d5abc159f1337d6caf766f4bc8",
-  "publishedAt": "2026-11-11T10:15:39.809Z"
+  "schemaVersion": 2,
+  "version": "1.0.8",
+  "tag": "v1.0.8",
+  "publishedAt": "2026-12-08T09:00:00.000Z",
+  "releaseUrl": "https://github.com/macro8n/download/releases/latest",
+  "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NBBMK69HR1T",
+  "platforms": {
+    "windows": {
+      "file": "macro8n-windows-setup.exe",
+      "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-windows-setup.exe"
+    },
+    "macos": {
+      "file": "macro8n-macos.dmg",
+      "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-macos.dmg"
+    },
+    "linuxAppImage": {
+      "file": "macro8n-linux.AppImage",
+      "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-linux.AppImage"
+    },
+    "linuxDeb": {
+      "file": "macro8n-linux.deb",
+      "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-linux.deb"
+    }
+  }
 }
