@@ -1,38 +1,38 @@
 {
   "schemaVersion": 2,
-  "version": "1.0.10",
-  "tag": "v1.0.10",
-  "publishedAt": "2026-12-09T02:25:11.243Z",
-  "releaseUrl": "https://github.com/macro8n/download/releases/tag/v1.0.10",
+  "version": "1.0.11",
+  "tag": "v1.0.11",
+  "publishedAt": "2026-12-09T04:46:32.061Z",
+  "releaseUrl": "https://github.com/macro8n/download/releases/tag/v1.0.11",
   "microsoftStoreUrl": "https://apps.microsoft.com/detail/9NBBMK69HR1T",
   "platforms": {
     "windows": {
       "file": "macro8n-windows-setup.exe",
       "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-windows-setup.exe",
-      "sha256": "97998fe743b44ec927e01aa0171fe42ed56d3e941cf20c8a672cc69b4410f102",
-      "sizeBytes": 128459400,
-      "sourceFile": "macro8n Setup 1.0.10.exe"
+      "sha256": "aae3531b6539820cd93b43c653b3a9c6efcdcbd40a8fe572e7a8041d9b19ac63",
+      "sizeBytes": 128466468,
+      "sourceFile": "macro8n Setup 1.0.11.exe"
     },
     "macos": {
       "file": "macro8n-macos.dmg",
       "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-macos.dmg",
-      "sha256": "97e2babd4b90067d90c4bafaf784eaaeb50222abb95013e1635e08623846710d",
-      "sizeBytes": 141601126,
-      "sourceFile": "macro8n-1.0.10-arm64.dmg"
+      "sha256": "c695214701d7b212e75ce0d7f38cacd31cff717657cc4c447a367021e3940d10",
+      "sizeBytes": 141613060,
+      "sourceFile": "macro8n-1.0.11-arm64.dmg"
     },
     "linuxAppImage": {
       "file": "macro8n-linux.AppImage",
       "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-linux.AppImage",
-      "sha256": "86531f25b535bd77adb7f19084524112b03f4cae76ab2b60d079584e3cd73245",
-      "sizeBytes": 139218728,
-      "sourceFile": "macro8n-1.0.10.AppImage"
+      "sha256": "a4fa750aa28739d047169c6610433906ff3b4eee93e095b08cf5aebbccf6e0ae",
+      "sizeBytes": 139231056,
+      "sourceFile": "macro8n-1.0.11.AppImage"
     },
     "linuxDeb": {
       "file": "macro8n-linux.deb",
       "url": "https://github.com/macro8n/download/releases/latest/download/macro8n-linux.deb",
-      "sha256": "7cb32fbc8a8aea1c86ddc5e93a2969c151c978813f00bbeb427d51dee2d78fa0",
-      "sizeBytes": 108972840,
-      "sourceFile": "macro8n_1.0.10_amd64.deb"
+      "sha256": "9ce018dc0f4c40542d2c1a1e79d376c636c5af9d36a1516b820efcbd15dc770f",
+      "sizeBytes": 108981132,
+      "sourceFile": "macro8n_1.0.11_amd64.deb"
     }
   }
 }
